@@ -1,0 +1,11 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows / editor files
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
